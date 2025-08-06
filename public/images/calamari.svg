@@ -1,0 +1,35 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="calamariGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CD853F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fef7f0"/>
+  
+  <!-- Plate -->
+  <ellipse cx="200" cy="180" rx="120" ry="40" fill="#F5F5DC" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- Calamari rings -->
+  <ellipse cx="160" cy="150" rx="15" ry="8" fill="url(#calamariGradient)" stroke="#8B4513" stroke-width="1"/>
+  <ellipse cx="200" cy="150" rx="15" ry="8" fill="url(#calamariGradient)" stroke="#8B4513" stroke-width="1"/>
+  <ellipse cx="240" cy="150" rx="15" ry="8" fill="url(#calamariGradient)" stroke="#8B4513" stroke-width="1"/>
+  <ellipse cx="180" cy="165" rx="15" ry="8" fill="url(#calamariGradient)" stroke="#8B4513" stroke-width="1"/>
+  <ellipse cx="220" cy="165" rx="15" ry="8" fill="url(#calamariGradient)" stroke="#8B4513" stroke-width="1"/>
+  
+  <!-- Lemon wedges -->
+  <path d="M 140 140 L 150 130 L 160 140 Z" fill="#FFD700"/>
+  <path d="M 260 140 L 270 130 L 280 140 Z" fill="#FFD700"/>
+  
+  <!-- Parsley garnish -->
+  <ellipse cx="200" cy="135" rx="2" ry="1" fill="#228B22" transform="rotate(45 200 135)"/>
+  <ellipse cx="195" cy="138" rx="2" ry="1" fill="#228B22" transform="rotate(-30 195 138)"/>
+  <ellipse cx="205" cy="138" rx="2" ry="1" fill="#228B22" transform="rotate(60 205 138)"/>
+  
+  <!-- Title -->
+  <text x="200" y="50" text-anchor="middle" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="#8b4513">Calamari</text>
+  <text x="200" y="70" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" fill="#a0522d">Crispy fried squid with garlic aioli</text>
+</svg> 

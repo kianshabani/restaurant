@@ -1,0 +1,41 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="custardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DEB887;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="caramelGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2691E;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fef7f0"/>
+  
+  <!-- Ramekin -->
+  <ellipse cx="200" cy="190" rx="60" ry="25" fill="#F5F5DC" stroke="#D4AF37" stroke-width="2"/>
+  <ellipse cx="200" cy="165" rx="55" ry="20" fill="#F5F5DC" stroke="#D4AF37" stroke-width="1"/>
+  
+  <!-- Custard -->
+  <ellipse cx="200" cy="170" rx="50" ry="18" fill="url(#custardGradient)"/>
+  
+  <!-- Caramelized sugar top -->
+  <ellipse cx="200" cy="152" rx="45" ry="8" fill="url(#caramelGradient)"/>
+  
+  <!-- Caramel cracks -->
+  <path d="M 160 152 L 165 150 L 170 152" stroke="#8B4513" stroke-width="1" fill="none"/>
+  <path d="M 180 152 L 185 150 L 190 152" stroke="#8B4513" stroke-width="1" fill="none"/>
+  <path d="M 200 152 L 205 150 L 210 152" stroke="#8B4513" stroke-width="1" fill="none"/>
+  <path d="M 220 152 L 225 150 L 230 152" stroke="#8B4513" stroke-width="1" fill="none"/>
+  <path d="M 240 152 L 245 150 L 250 152" stroke="#8B4513" stroke-width="1" fill="none"/>
+  
+  <!-- Vanilla bean -->
+  <ellipse cx="200" cy="175" rx="15" ry="2" fill="#8B4513" opacity="0.6"/>
+  
+  <!-- Title -->
+  <text x="200" y="50" text-anchor="middle" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="#8b4513">Crème Brûlée</text>
+  <text x="200" y="70" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" fill="#a0522d">Classic vanilla custard with caramelized sugar</text>
+</svg> 
