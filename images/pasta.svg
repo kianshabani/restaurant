@@ -1,0 +1,40 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pastaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5DEB3;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#DEB887;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CD853F;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="plateGradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E8D0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fef7f0"/>
+  
+  <!-- Plate -->
+  <ellipse cx="200" cy="180" rx="120" ry="40" fill="url(#plateGradient3)" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- Pasta strands -->
+  <path d="M 140 160 Q 160 150 180 160 Q 200 170 220 160 Q 240 150 260 160" stroke="url(#pastaGradient)" stroke-width="8" fill="none"/>
+  <path d="M 150 165 Q 170 155 190 165 Q 210 175 230 165 Q 250 155 270 165" stroke="url(#pastaGradient)" stroke-width="8" fill="none"/>
+  <path d="M 145 170 Q 165 160 185 170 Q 205 180 225 170 Q 245 160 265 170" stroke="url(#pastaGradient)" stroke-width="8" fill="none"/>
+  
+  <!-- Parmesan cheese -->
+  <circle cx="180" cy="150" r="3" fill="#FFF8DC" opacity="0.8"/>
+  <circle cx="220" cy="150" r="3" fill="#FFF8DC" opacity="0.8"/>
+  <circle cx="200" cy="145" r="2" fill="#FFF8DC" opacity="0.8"/>
+  <circle cx="190" cy="155" r="2" fill="#FFF8DC" opacity="0.8"/>
+  <circle cx="210" cy="155" r="2" fill="#FFF8DC" opacity="0.8"/>
+  
+  <!-- Truffle shavings -->
+  <ellipse cx="170" cy="140" rx="2" ry="1" fill="#2F4F4F" opacity="0.7"/>
+  <ellipse cx="230" cy="140" rx="2" ry="1" fill="#2F4F4F" opacity="0.7"/>
+  <ellipse cx="200" cy="135" rx="1.5" ry="0.8" fill="#2F4F4F" opacity="0.7"/>
+  
+  <!-- Title -->
+  <text x="200" y="50" text-anchor="middle" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="#8b4513">Truffle Pasta</text>
+  <text x="200" y="70" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" fill="#a0522d">Homemade fettuccine with black truffle</text>
+</svg> 

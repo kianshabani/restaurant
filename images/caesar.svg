@@ -1,0 +1,38 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lettuceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#32CD32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="#fef7f0"/>
+  
+  <!-- Bowl -->
+  <ellipse cx="200" cy="180" rx="100" ry="35" fill="#F5F5DC" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- Lettuce leaves -->
+  <ellipse cx="180" cy="150" rx="25" ry="15" fill="url(#lettuceGradient)" transform="rotate(15 180 150)"/>
+  <ellipse cx="220" cy="150" rx="25" ry="15" fill="url(#lettuceGradient)" transform="rotate(-15 220 150)"/>
+  <ellipse cx="200" cy="140" rx="20" ry="12" fill="url(#lettuceGradient)" transform="rotate(45 200 140)"/>
+  <ellipse cx="190" cy="160" rx="18" ry="10" fill="url(#lettuceGradient)" transform="rotate(-30 190 160)"/>
+  <ellipse cx="210" cy="160" rx="18" ry="10" fill="url(#lettuceGradient)" transform="rotate(30 210 160)"/>
+  
+  <!-- Croutons -->
+  <rect x="170" y="145" width="8" height="6" rx="1" fill="#DEB887" transform="rotate(20 170 145)"/>
+  <rect x="185" y="150" width="8" height="6" rx="1" fill="#DEB887" transform="rotate(-15 185 150)"/>
+  <rect x="200" y="148" width="8" height="6" rx="1" fill="#DEB887" transform="rotate(45 200 148)"/>
+  <rect x="215" y="152" width="8" height="6" rx="1" fill="#DEB887" transform="rotate(-25 215 152)"/>
+  <rect x="230" y="147" width="8" height="6" rx="1" fill="#DEB887" transform="rotate(10 230 147)"/>
+  
+  <!-- Parmesan cheese -->
+  <ellipse cx="175" cy="155" rx="3" ry="2" fill="#FFF8DC" opacity="0.8"/>
+  <ellipse cx="225" cy="155" rx="3" ry="2" fill="#FFF8DC" opacity="0.8"/>
+  <ellipse cx="200" cy="165" rx="3" ry="2" fill="#FFF8DC" opacity="0.8"/>
+  
+  <!-- Title -->
+  <text x="200" y="50" text-anchor="middle" font-family="Playfair Display, serif" font-size="24" font-weight="700" fill="#8b4513">Caesar Salad</text>
+  <text x="200" y="70" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="14" fill="#a0522d">Fresh romaine lettuce with classic caesar dressing</text>
+</svg> 
